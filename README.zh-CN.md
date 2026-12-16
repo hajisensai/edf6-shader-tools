@@ -78,4 +78,4 @@ python -B shader_sgo.py repack $member work/SND_MECH.SGO --archive $cpk --hlsl 1
 
 ## 许可证
 
-工具代码采用 MIT 许可证，见 [LICENSE](LICENSE)。`edf6shader/` 中的 CPK / CRILAYLA 读取代码保留原许可证（Unlicense，见 `edf6shader/LICENSE.edf6-cpk`）。SGO 布局依照 edf-tools 记录的格式。本项目与 SANDLOT、D3 PUBLISHER 无关。
+工具代码采用 GNU 通用公共许可证第 3 版或任意更新版本（GPL-3.0-or-later），见 [LICENSE](LICENSE)（2026-12-16 之前的版本为 MIT）。`edf6shader/` 中的 CPK / CRILAYLA 读取代码保留原许可证（Unlicense，见 `edf6shader/LICENSE.edf6-cpk`）。SGO 布局依照 edf-tools 记录的格式。本项目与 SANDLOT、D3 PUBLISHER 无关。

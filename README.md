@@ -78,4 +78,4 @@ Passing these offline checks does not prove the shader looks right. Always look 
 
 ## License
 
-The tool code is under the MIT license; see [LICENSE](LICENSE). The CPK / CRILAYLA readers in `edf6shader/` keep their original license (Unlicense, see `edf6shader/LICENSE.edf6-cpk`). The SGO layout follows the format as documented by edf-tools. This project is not affiliated with SANDLOT or D3 PUBLISHER.
+The tool code is under the GNU General Public License v3.0 or later (GPL-3.0-or-later); see [LICENSE](LICENSE) (versions before 2026-12-16 were MIT). The CPK / CRILAYLA readers in `edf6shader/` keep their original license (Unlicense, see `edf6shader/LICENSE.edf6-cpk`). The SGO layout follows the format as documented by edf-tools. This project is not affiliated with SANDLOT or D3 PUBLISHER.
